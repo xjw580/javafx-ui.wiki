@@ -1,3 +1,3 @@
 ### 演示
 
-![demo](https://raw.githubusercontent.com/xjw580/images/main/javafx-ui-wiki/gif/messageBox.gif)
+![demo](https://raw.githubusercontent.com/xjw580/images/main/javafx-ui-wiki/img/messageBox.png)
