@@ -1,5 +1,6 @@
 ### 演示
 ![demo](https://raw.githubusercontent.com/xjw580/images/main/javafx-ui-wiki/img/comboBox.png)
+![demo](https://raw.githubusercontent.com/xjw580/images/main/javafx-ui-wiki/img/comboBox1.png)
 
 ### 样式类
 1. 基类：combo-box-ui
