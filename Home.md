@@ -24,6 +24,8 @@
 
 12. [`TitledPane`](https://github.com/xjw580/javafx-ui/wiki/TitledPane样式)
 
+13. [`ContextMenu`](https://github.com/xjw580/javafx-ui/wiki/ContextMenu样式)
+
 ### 组件
 
 1. [`Calendar`](https://github.com/xjw580/javafx-ui/wiki/组件Calendar)
@@ -49,5 +51,3 @@
 11. [`Time`](https://github.com/xjw580/javafx-ui/wiki/组件Time)
 
 12. [`Title`](https://github.com/xjw580/javafx-ui/wiki/组件Title)
-
-13. [`ContextMenu`](https://github.com/xjw580/javafx-ui/wiki/ContextMenu样式)
